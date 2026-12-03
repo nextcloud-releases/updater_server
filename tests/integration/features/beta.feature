@@ -809,22 +809,22 @@ Feature: Testing the update scenario of beta releases
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "35.0.3.2" is available
-    And URL to download is "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.3/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.3/nextcloud-35.0.3.tar.bz2"
+    And Update to version "35.0.4.0" is available
+    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/35/admin_manual/maintenance/upgrade.html"
     And EOL is set to "0"
     And The signature is
     """
-    Q4jOGVUFIVT39bHWlKb36zaU+r5ZRB/HoyHG41nAkgtAoYDhNeTyz4a9rpFimJEu
-    s1ORyZoKU90wP0k18WKr3CsNfqYJovtWJCPyX1Ba4S34BG9XKyEukN7IxiCrFHuv
-    X6oZecBIz8d6ZFAtNf1iS4rRZV6kF0TaySHL06nWnUHUVgvtFCfHAu+F1yzZnQA+
-    xD8SogiIVu1qzimBsqpbKuTyzUPn+crgHRFVFdc8/BL2qqGtjiUo+BSeS0Gavt8o
-    JGz174HwIkTOLDZUIKRtOTtKSmIvN5V5B68MFbbFjawAhuqKaXCp9goUAcRpsx5Y
-    TdsG0ayiaOMkqKe55rjv7A==
+    JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
+    9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
+    Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
+    0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
+    dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
+    P5bWMk+Pj86e2+tFhmEmWg==
     """
 
   Scenario: Updating Nextcloud 35 on the beta channel
@@ -834,20 +834,20 @@ Feature: Testing the update scenario of beta releases
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "35.0.3.2" is available
-    And URL to download is "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.3/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.3/nextcloud-35.0.3.tar.bz2"
+    And Update to version "35.0.4.0" is available
+    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/35/admin_manual/maintenance/upgrade.html"
     And EOL is set to "0"
     And The signature is
     """
-    Q4jOGVUFIVT39bHWlKb36zaU+r5ZRB/HoyHG41nAkgtAoYDhNeTyz4a9rpFimJEu
-    s1ORyZoKU90wP0k18WKr3CsNfqYJovtWJCPyX1Ba4S34BG9XKyEukN7IxiCrFHuv
-    X6oZecBIz8d6ZFAtNf1iS4rRZV6kF0TaySHL06nWnUHUVgvtFCfHAu+F1yzZnQA+
-    xD8SogiIVu1qzimBsqpbKuTyzUPn+crgHRFVFdc8/BL2qqGtjiUo+BSeS0Gavt8o
-    JGz174HwIkTOLDZUIKRtOTtKSmIvN5V5B68MFbbFjawAhuqKaXCp9goUAcRpsx5Y
-    TdsG0ayiaOMkqKe55rjv7A==
+    JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
+    9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
+    Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
+    0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
+    dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
+    P5bWMk+Pj86e2+tFhmEmWg==
     """

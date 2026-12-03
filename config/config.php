@@ -1765,6 +1765,86 @@ vbaIJ8CiZnKdMBDAdXAVMA==',
 		],
 	],
 	'beta' => [
+		'35' => [
+			'100' => [
+				'latest' => '35.0.4 RC1',
+				'internalVersion' => '35.0.4.0',
+				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip',
+				'downloads' => [
+					'bz2' => [
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.tar.bz2',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.tar.bz2',
+					],
+					'zip' => [
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.zip',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip',
+					],
+				],
+				'web' => 'https://docs.nextcloud.com/server/35/admin_manual/maintenance/upgrade.html',
+				'eol' => '',
+				'minPHPVersion' => '8.3',
+				'signature' => 'JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
+9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
+Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
+0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
+dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
+P5bWMk+Pj86e2+tFhmEmWg==',
+				'signatures' => [
+					'bz2' => 'Yconyu1JGaULbhT+pm9oU/7IMY906M/HY+K9iYWZh00JSMxgMpT9c3uh4wgwCbSh
+OalR4mbcAbZxEIB66X68Hr+gWSqnI4NSakU6cs6Q7P4eQk9lLDbsIX8pdxd/FFSz
+ZR+48scXNJwRUZU+b1APW3JCSfJnHXCh3ELFvX2in7rMzyvVXk6pHs3nXrjIkwq3
+VlCEANPxtkakruw0i3MLfuxTQZeSK6ekJKDT8VSS7kedhKZJnzVn8zhIKjUB2Fhh
+tCrrYwrOfPKEHSojf/JO4/xRETGtLTCllPFxqkQ1GPw5RV8AMJPpg0FjHNaT47By
+c4GzHLzYDAD9bSoIT8McZQ==',
+					'zip' => 'JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
+9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
+Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
+0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
+dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
+P5bWMk+Pj86e2+tFhmEmWg==',
+				],
+			],
+		],
+		'34.0.6.2' => [
+			'100' => [
+				'latest' => '35.0.4 RC1',
+				'internalVersion' => '35.0.4.0',
+				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip',
+				'downloads' => [
+					'bz2' => [
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.tar.bz2',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.tar.bz2',
+					],
+					'zip' => [
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.zip',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip',
+					],
+				],
+				'web' => 'https://docs.nextcloud.com/server/35/admin_manual/maintenance/upgrade.html',
+				'eol' => '',
+				'minPHPVersion' => '8.3',
+				'signature' => 'JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
+9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
+Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
+0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
+dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
+P5bWMk+Pj86e2+tFhmEmWg==',
+				'signatures' => [
+					'bz2' => 'Yconyu1JGaULbhT+pm9oU/7IMY906M/HY+K9iYWZh00JSMxgMpT9c3uh4wgwCbSh
+OalR4mbcAbZxEIB66X68Hr+gWSqnI4NSakU6cs6Q7P4eQk9lLDbsIX8pdxd/FFSz
+ZR+48scXNJwRUZU+b1APW3JCSfJnHXCh3ELFvX2in7rMzyvVXk6pHs3nXrjIkwq3
+VlCEANPxtkakruw0i3MLfuxTQZeSK6ekJKDT8VSS7kedhKZJnzVn8zhIKjUB2Fhh
+tCrrYwrOfPKEHSojf/JO4/xRETGtLTCllPFxqkQ1GPw5RV8AMJPpg0FjHNaT47By
+c4GzHLzYDAD9bSoIT8McZQ==',
+					'zip' => 'JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
+9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
+Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
+0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
+dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
+P5bWMk+Pj86e2+tFhmEmWg==',
+				],
+			],
+		],
 	],
 	'daily' => [
 		'35' => [
