@@ -709,22 +709,22 @@ Feature: Testing the update scenario of beta releases
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "33.0.12.0" is available
-    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc1/nextcloud-33.0.12rc1.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc1/nextcloud-33.0.12rc1.tar.bz2"
+    And Update to version "33.0.12.1" is available
+    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc2/nextcloud-33.0.12rc2.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc2/nextcloud-33.0.12rc2.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/33/admin_manual/maintenance/upgrade.html"
     And EOL date is set to "2027-02-18"
     And The signature is
     """
-    Ln+ZtcXM9kI05HmneD/SEb2D/uhMXRsCil6P7pPskjVJ0mB3gQ1tudlYzvLGnUfL
-    9ChxMGNpzH6TJ7QtdaeoQr331cSol7i7PxKlhysKjyOrV2bBHYs2KxQZ3AIjIPWn
-    i/6ghnfMcO+/VJ+rFOI3osADV+bJu82IYMLjN7xyp2WBsKReeyKb1hJ4mntK9Plh
-    5MqAjz48F0OTfMRT+eGxBCcbDPLuag+tHf3PYKVsyZdf6pwW7/FlNqMUIB2q0R71
-    Xl4xPlNq6hRfywlKuvpSSGIubQcI3OhoYMLzUzW9+VyEE625u+7Eyh+NBlyoKZ1b
-    tjDL4M864oQVKIovLqcFsQ==
+    0JZ4dDEfAeMrcYbjk5JTXNq7h9SGFvXmLrMubhfE7YM16LuVutvZzDZSDSVSk2D1
+    YBB3yHqDLW9h2q946yp4QqDKGh9M9jIt+0TvI63DtT39dDkcNSII2mFICU111o52
+    O0vJeiQDxhuiLnLnadO2sD+ZoFjrHThxcD8RdxCsbHG8WvJV+zfynAdjoQcNXKfp
+    uv11DNoMJiq3XTV5LUgYm/WaZShQ6fYhy2iecsJjx8RjP8HALHQnjVEBVIs/zzro
+    uf2BfCsFuYvQPl1t9Y10psCpyGZAf9U5ltD7lE5DbjsSrJM7UijB1JGrHtt+0959
+    nTaF8qrxVadNieNWHP0kNg==
     """
 
   Scenario: Updating Nextcloud 33 on the beta channel
@@ -734,47 +734,47 @@ Feature: Testing the update scenario of beta releases
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "33.0.12.0" is available
-    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc1/nextcloud-33.0.12rc1.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc1/nextcloud-33.0.12rc1.tar.bz2"
+    And Update to version "33.0.12.1" is available
+    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc2/nextcloud-33.0.12rc2.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc2/nextcloud-33.0.12rc2.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/33/admin_manual/maintenance/upgrade.html"
     And EOL date is set to "2027-02-18"
     And The signature is
     """
-    Ln+ZtcXM9kI05HmneD/SEb2D/uhMXRsCil6P7pPskjVJ0mB3gQ1tudlYzvLGnUfL
-    9ChxMGNpzH6TJ7QtdaeoQr331cSol7i7PxKlhysKjyOrV2bBHYs2KxQZ3AIjIPWn
-    i/6ghnfMcO+/VJ+rFOI3osADV+bJu82IYMLjN7xyp2WBsKReeyKb1hJ4mntK9Plh
-    5MqAjz48F0OTfMRT+eGxBCcbDPLuag+tHf3PYKVsyZdf6pwW7/FlNqMUIB2q0R71
-    Xl4xPlNq6hRfywlKuvpSSGIubQcI3OhoYMLzUzW9+VyEE625u+7Eyh+NBlyoKZ1b
-    tjDL4M864oQVKIovLqcFsQ==
+    0JZ4dDEfAeMrcYbjk5JTXNq7h9SGFvXmLrMubhfE7YM16LuVutvZzDZSDSVSk2D1
+    YBB3yHqDLW9h2q946yp4QqDKGh9M9jIt+0TvI63DtT39dDkcNSII2mFICU111o52
+    O0vJeiQDxhuiLnLnadO2sD+ZoFjrHThxcD8RdxCsbHG8WvJV+zfynAdjoQcNXKfp
+    uv11DNoMJiq3XTV5LUgYm/WaZShQ6fYhy2iecsJjx8RjP8HALHQnjVEBVIs/zzro
+    uf2BfCsFuYvQPl1t9Y10psCpyGZAf9U5ltD7lE5DbjsSrJM7UijB1JGrHtt+0959
+    nTaF8qrxVadNieNWHP0kNg==
     """
 
   Scenario: Updating Nextcloud latest 33 to 34 on the beta channel
     Given There is a release with channel "beta"
-    And The received version is "33.0.12.0"
+    And The received version is "33.0.12.1"
     And The received PHP version is "8.2.0"
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "34.0.7.0" is available
-    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc1/nextcloud-34.0.7rc1.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc1/nextcloud-34.0.7rc1.tar.bz2"
+    And Update to version "34.0.7.1" is available
+    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc2/nextcloud-34.0.7rc2.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc2/nextcloud-34.0.7rc2.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/34/admin_manual/maintenance/upgrade.html"
     And EOL date is set to "2027-06-09"
     And The signature is
     """
-    BbTKa2k7i6kNOFR03yVidH4CrbnyxLkA0F76Yb4VMsP6u0D1/I//2ZAuuzgpjvOZ
-    mOS73WZRzUDeTz2LWnMSFEoOL+C4Ygl5ro9v+cYI2HNT7gllIh4i0Z21ogXPuXq8
-    cbD5O1Wn0L8lVeO2YX/bAs3zFu9Ps86P0na7G2VA+9ilGUh3sWFcMOtpJeKvdshx
-    DazO8whpWh4P+By3E+xB/D08lV/DMEcaEg39hBzo/31ulEjJgRa1Dtf3VZhfdMX9
-    r0+xil3b1r4DJGQcIhTu0qUjaBphFluVWXQgF1JzodALxPZOj2X538qrT94gXCJ4
-    i482iJKWzkfXf5wc+hldFQ==
+    MR3FoYfFpRoaFq4ksgjCXKwtTURApGYotnS5gKWU8GNZqz2XqtVEHCnWX1ZAlbHF
+    uyHTwzj8KjuVaSuXn8R/do58RvPXDMuiSXnyePFz2RsY1d7IPut33tYaVnvrwUlK
+    DeERXcoAfoEmWCGyP6aIlhQ0oB9a6zDkGZLwa+ijk66LlIHGbFOeVt9Bh3T6FUIQ
+    dhonJHyZMIB1dK2bXK5VFz+W8PdgtjCq+ch2UhzD+tDO/cHd1oBqRpbfIjsvWg2G
+    AOkiWzRJlca535U81jCDhaYfa4xoSMO08zIVP9Rhf8Tx2aoCT4BkAC62CXQ57zcb
+    hN8zNvqMCPxSixDG5NdxLg==
     """
 
   Scenario: Updating Nextcloud 34 on the beta channel
@@ -784,47 +784,47 @@ Feature: Testing the update scenario of beta releases
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "34.0.7.0" is available
-    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc1/nextcloud-34.0.7rc1.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc1/nextcloud-34.0.7rc1.tar.bz2"
+    And Update to version "34.0.7.1" is available
+    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc2/nextcloud-34.0.7rc2.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc2/nextcloud-34.0.7rc2.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/34/admin_manual/maintenance/upgrade.html"
     And EOL date is set to "2027-06-09"
     And The signature is
     """
-    BbTKa2k7i6kNOFR03yVidH4CrbnyxLkA0F76Yb4VMsP6u0D1/I//2ZAuuzgpjvOZ
-    mOS73WZRzUDeTz2LWnMSFEoOL+C4Ygl5ro9v+cYI2HNT7gllIh4i0Z21ogXPuXq8
-    cbD5O1Wn0L8lVeO2YX/bAs3zFu9Ps86P0na7G2VA+9ilGUh3sWFcMOtpJeKvdshx
-    DazO8whpWh4P+By3E+xB/D08lV/DMEcaEg39hBzo/31ulEjJgRa1Dtf3VZhfdMX9
-    r0+xil3b1r4DJGQcIhTu0qUjaBphFluVWXQgF1JzodALxPZOj2X538qrT94gXCJ4
-    i482iJKWzkfXf5wc+hldFQ==
+    MR3FoYfFpRoaFq4ksgjCXKwtTURApGYotnS5gKWU8GNZqz2XqtVEHCnWX1ZAlbHF
+    uyHTwzj8KjuVaSuXn8R/do58RvPXDMuiSXnyePFz2RsY1d7IPut33tYaVnvrwUlK
+    DeERXcoAfoEmWCGyP6aIlhQ0oB9a6zDkGZLwa+ijk66LlIHGbFOeVt9Bh3T6FUIQ
+    dhonJHyZMIB1dK2bXK5VFz+W8PdgtjCq+ch2UhzD+tDO/cHd1oBqRpbfIjsvWg2G
+    AOkiWzRJlca535U81jCDhaYfa4xoSMO08zIVP9Rhf8Tx2aoCT4BkAC62CXQ57zcb
+    hN8zNvqMCPxSixDG5NdxLg==
     """
 
   Scenario: Updating Nextcloud latest 34 to 35 on the beta channel
     Given There is a release with channel "beta"
-    And The received version is "34.0.7.0"
+    And The received version is "34.0.7.1"
     And The received PHP version is "8.3.0"
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "35.0.4.0" is available
-    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.tar.bz2"
+    And Update to version "35.0.4.1" is available
+    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc2/nextcloud-35.0.4rc2.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc2/nextcloud-35.0.4rc2.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/35/admin_manual/maintenance/upgrade.html"
     And EOL is set to "0"
     And The signature is
     """
-    JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
-    9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
-    Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
-    0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
-    dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
-    P5bWMk+Pj86e2+tFhmEmWg==
+    d/sAYi1XiKJz0U31Id7uBSDgoPoUPgk7tY+C0V5jlyEeeg14F72NSJKi2eDAJ5W3
+    kxvDp8ees6pZYDlu0dAg7SL9aNpjfKW9wUHNN0YTytG3lklfuO6Bo24zDOE5lvoP
+    n2/t6z6gS0I/ZrF/xO63cxGskilP7k3SS/VnD5isHiBCoam3iyp/BlgjpzXTCIMf
+    Ldt+suPnBvVFtkQnrjF+Kz/gsZOYjqBm8XEFeLDAidivmu6C6hF9Ce9Z8gOtQx8E
+    p3jQ56LtJDPMBn+qXzjqir2TKXz8cEB00f7qaDxFHwBVY57jC3q1a8ReonqYENsl
+    ufq3bDHgLcGGXC69WXuguw==
     """
 
   Scenario: Updating Nextcloud 35 on the beta channel
@@ -834,20 +834,20 @@ Feature: Testing the update scenario of beta releases
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "35.0.4.0" is available
-    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.tar.bz2"
+    And Update to version "35.0.4.1" is available
+    And URL to download is "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc2/nextcloud-35.0.4rc2.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc2/nextcloud-35.0.4rc2.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/35/admin_manual/maintenance/upgrade.html"
     And EOL is set to "0"
     And The signature is
     """
-    JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
-    9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
-    Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
-    0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
-    dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
-    P5bWMk+Pj86e2+tFhmEmWg==
+    d/sAYi1XiKJz0U31Id7uBSDgoPoUPgk7tY+C0V5jlyEeeg14F72NSJKi2eDAJ5W3
+    kxvDp8ees6pZYDlu0dAg7SL9aNpjfKW9wUHNN0YTytG3lklfuO6Bo24zDOE5lvoP
+    n2/t6z6gS0I/ZrF/xO63cxGskilP7k3SS/VnD5isHiBCoam3iyp/BlgjpzXTCIMf
+    Ldt+suPnBvVFtkQnrjF+Kz/gsZOYjqBm8XEFeLDAidivmu6C6hF9Ce9Z8gOtQx8E
+    p3jQ56LtJDPMBn+qXzjqir2TKXz8cEB00f7qaDxFHwBVY57jC3q1a8ReonqYENsl
+    ufq3bDHgLcGGXC69WXuguw==
     """

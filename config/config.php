@@ -1767,241 +1767,241 @@ vbaIJ8CiZnKdMBDAdXAVMA==',
 	'beta' => [
 		'35' => [
 			'100' => [
-				'latest' => '35.0.4 RC1',
-				'internalVersion' => '35.0.4.0',
-				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip',
+				'latest' => '35.0.4 RC2',
+				'internalVersion' => '35.0.4.1',
+				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.zip',
 				'downloads' => [
 					'bz2' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.tar.bz2',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.tar.bz2',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc2/nextcloud-35.0.4rc2.tar.bz2',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.tar.bz2',
 					],
 					'zip' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.zip',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc2/nextcloud-35.0.4rc2.zip',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.zip',
 					],
 				],
 				'web' => 'https://docs.nextcloud.com/server/35/admin_manual/maintenance/upgrade.html',
 				'eol' => '',
 				'minPHPVersion' => '8.3',
-				'signature' => 'JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
-9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
-Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
-0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
-dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
-P5bWMk+Pj86e2+tFhmEmWg==',
+				'signature' => 'd/sAYi1XiKJz0U31Id7uBSDgoPoUPgk7tY+C0V5jlyEeeg14F72NSJKi2eDAJ5W3
+kxvDp8ees6pZYDlu0dAg7SL9aNpjfKW9wUHNN0YTytG3lklfuO6Bo24zDOE5lvoP
+n2/t6z6gS0I/ZrF/xO63cxGskilP7k3SS/VnD5isHiBCoam3iyp/BlgjpzXTCIMf
+Ldt+suPnBvVFtkQnrjF+Kz/gsZOYjqBm8XEFeLDAidivmu6C6hF9Ce9Z8gOtQx8E
+p3jQ56LtJDPMBn+qXzjqir2TKXz8cEB00f7qaDxFHwBVY57jC3q1a8ReonqYENsl
+ufq3bDHgLcGGXC69WXuguw==',
 				'signatures' => [
-					'bz2' => 'Yconyu1JGaULbhT+pm9oU/7IMY906M/HY+K9iYWZh00JSMxgMpT9c3uh4wgwCbSh
-OalR4mbcAbZxEIB66X68Hr+gWSqnI4NSakU6cs6Q7P4eQk9lLDbsIX8pdxd/FFSz
-ZR+48scXNJwRUZU+b1APW3JCSfJnHXCh3ELFvX2in7rMzyvVXk6pHs3nXrjIkwq3
-VlCEANPxtkakruw0i3MLfuxTQZeSK6ekJKDT8VSS7kedhKZJnzVn8zhIKjUB2Fhh
-tCrrYwrOfPKEHSojf/JO4/xRETGtLTCllPFxqkQ1GPw5RV8AMJPpg0FjHNaT47By
-c4GzHLzYDAD9bSoIT8McZQ==',
-					'zip' => 'JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
-9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
-Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
-0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
-dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
-P5bWMk+Pj86e2+tFhmEmWg==',
+					'bz2' => 'JtCFJEl/vg1DDF6K9Pnr31PDVLDsJtAKrmDe7Noi/XB6R1vqMn4kyUbzm468sfUL
+f91Vft76CU3qN1omviwbLwJ3w8perLBJLsicpYhDNfm+HJgJYzMZUdpfGExBTOEi
+pydzvwwJIjEYCJc64bsbq/FO4sDu0+0Ss/jdsHXnpKEen072bCsUGQkCnnhj5ZT7
+QZWcDhNpumC0MyP84yqyanP4A7hGBB/QNBSKZh5As8ePKP+uMFVPe20UKWoCR8W2
+C9K28gfIoOaHsWsNOPf58Bo9fzzsOgtuW/UdpZ+g+8esP+wWT/VY0ZYyc+hKqArO
+zCNsaSNiJhPYa5UHdb1R8g==',
+					'zip' => 'd/sAYi1XiKJz0U31Id7uBSDgoPoUPgk7tY+C0V5jlyEeeg14F72NSJKi2eDAJ5W3
+kxvDp8ees6pZYDlu0dAg7SL9aNpjfKW9wUHNN0YTytG3lklfuO6Bo24zDOE5lvoP
+n2/t6z6gS0I/ZrF/xO63cxGskilP7k3SS/VnD5isHiBCoam3iyp/BlgjpzXTCIMf
+Ldt+suPnBvVFtkQnrjF+Kz/gsZOYjqBm8XEFeLDAidivmu6C6hF9Ce9Z8gOtQx8E
+p3jQ56LtJDPMBn+qXzjqir2TKXz8cEB00f7qaDxFHwBVY57jC3q1a8ReonqYENsl
+ufq3bDHgLcGGXC69WXuguw==',
 				],
 			],
 		],
-		'34.0.7.0' => [
+		'34.0.7.1' => [
 			'100' => [
-				'latest' => '35.0.4 RC1',
-				'internalVersion' => '35.0.4.0',
-				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip',
+				'latest' => '35.0.4 RC2',
+				'internalVersion' => '35.0.4.1',
+				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.zip',
 				'downloads' => [
 					'bz2' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.tar.bz2',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.tar.bz2',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc2/nextcloud-35.0.4rc2.tar.bz2',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.tar.bz2',
 					],
 					'zip' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc1/nextcloud-35.0.4rc1.zip',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc1.zip',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v35.0.4rc2/nextcloud-35.0.4rc2.zip',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-35.0.4rc2.zip',
 					],
 				],
 				'web' => 'https://docs.nextcloud.com/server/35/admin_manual/maintenance/upgrade.html',
 				'eol' => '',
 				'minPHPVersion' => '8.3',
-				'signature' => 'JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
-9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
-Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
-0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
-dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
-P5bWMk+Pj86e2+tFhmEmWg==',
+				'signature' => 'd/sAYi1XiKJz0U31Id7uBSDgoPoUPgk7tY+C0V5jlyEeeg14F72NSJKi2eDAJ5W3
+kxvDp8ees6pZYDlu0dAg7SL9aNpjfKW9wUHNN0YTytG3lklfuO6Bo24zDOE5lvoP
+n2/t6z6gS0I/ZrF/xO63cxGskilP7k3SS/VnD5isHiBCoam3iyp/BlgjpzXTCIMf
+Ldt+suPnBvVFtkQnrjF+Kz/gsZOYjqBm8XEFeLDAidivmu6C6hF9Ce9Z8gOtQx8E
+p3jQ56LtJDPMBn+qXzjqir2TKXz8cEB00f7qaDxFHwBVY57jC3q1a8ReonqYENsl
+ufq3bDHgLcGGXC69WXuguw==',
 				'signatures' => [
-					'bz2' => 'Yconyu1JGaULbhT+pm9oU/7IMY906M/HY+K9iYWZh00JSMxgMpT9c3uh4wgwCbSh
-OalR4mbcAbZxEIB66X68Hr+gWSqnI4NSakU6cs6Q7P4eQk9lLDbsIX8pdxd/FFSz
-ZR+48scXNJwRUZU+b1APW3JCSfJnHXCh3ELFvX2in7rMzyvVXk6pHs3nXrjIkwq3
-VlCEANPxtkakruw0i3MLfuxTQZeSK6ekJKDT8VSS7kedhKZJnzVn8zhIKjUB2Fhh
-tCrrYwrOfPKEHSojf/JO4/xRETGtLTCllPFxqkQ1GPw5RV8AMJPpg0FjHNaT47By
-c4GzHLzYDAD9bSoIT8McZQ==',
-					'zip' => 'JEjlREdjaLYSaXQOEBDAs4D/usZpLyXKidxcNyNMS5V2ZAssoIudU0gbR7os5Zst
-9NaLnyizrX7qD1ewIO/H1fxgaTVNSVxvGy7vjIVeac918V6Pqan/W7ntawqxRbvf
-Nf6e62TdVfi+4KYrgNx9VEgvHHRlw5uX8FSaKXl3fhfRxKZ3KD7tD000Z/A7hMb9
-0Xcsx+42tdmf49onKCX3rGhSo+RZ+zW4cbE1HJVJ1nIYLXYWpK1sJxoIrtbXWkuM
-dt1aG/gHFIUSnAeZ05HmR25QTVxGEISM/Bo7Js/FQJbLej0pgB99AP4XwQ1DOi6u
-P5bWMk+Pj86e2+tFhmEmWg==',
+					'bz2' => 'JtCFJEl/vg1DDF6K9Pnr31PDVLDsJtAKrmDe7Noi/XB6R1vqMn4kyUbzm468sfUL
+f91Vft76CU3qN1omviwbLwJ3w8perLBJLsicpYhDNfm+HJgJYzMZUdpfGExBTOEi
+pydzvwwJIjEYCJc64bsbq/FO4sDu0+0Ss/jdsHXnpKEen072bCsUGQkCnnhj5ZT7
+QZWcDhNpumC0MyP84yqyanP4A7hGBB/QNBSKZh5As8ePKP+uMFVPe20UKWoCR8W2
+C9K28gfIoOaHsWsNOPf58Bo9fzzsOgtuW/UdpZ+g+8esP+wWT/VY0ZYyc+hKqArO
+zCNsaSNiJhPYa5UHdb1R8g==',
+					'zip' => 'd/sAYi1XiKJz0U31Id7uBSDgoPoUPgk7tY+C0V5jlyEeeg14F72NSJKi2eDAJ5W3
+kxvDp8ees6pZYDlu0dAg7SL9aNpjfKW9wUHNN0YTytG3lklfuO6Bo24zDOE5lvoP
+n2/t6z6gS0I/ZrF/xO63cxGskilP7k3SS/VnD5isHiBCoam3iyp/BlgjpzXTCIMf
+Ldt+suPnBvVFtkQnrjF+Kz/gsZOYjqBm8XEFeLDAidivmu6C6hF9Ce9Z8gOtQx8E
+p3jQ56LtJDPMBn+qXzjqir2TKXz8cEB00f7qaDxFHwBVY57jC3q1a8ReonqYENsl
+ufq3bDHgLcGGXC69WXuguw==',
 				],
 			],
 		],
 		'34' => [
 			'100' => [
-				'latest' => '34.0.7 RC1',
-				'internalVersion' => '34.0.7.0',
-				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.zip',
+				'latest' => '34.0.7 RC2',
+				'internalVersion' => '34.0.7.1',
+				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.zip',
 				'downloads' => [
 					'bz2' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc1/nextcloud-34.0.7rc1.tar.bz2',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.tar.bz2',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc2/nextcloud-34.0.7rc2.tar.bz2',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.tar.bz2',
 					],
 					'zip' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc1/nextcloud-34.0.7rc1.zip',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.zip',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc2/nextcloud-34.0.7rc2.zip',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.zip',
 					],
 				],
 				'web' => 'https://docs.nextcloud.com/server/34/admin_manual/maintenance/upgrade.html',
 				'eol' => '2027-06-09',
 				'minPHPVersion' => '8.2',
-				'signature' => 'BbTKa2k7i6kNOFR03yVidH4CrbnyxLkA0F76Yb4VMsP6u0D1/I//2ZAuuzgpjvOZ
-mOS73WZRzUDeTz2LWnMSFEoOL+C4Ygl5ro9v+cYI2HNT7gllIh4i0Z21ogXPuXq8
-cbD5O1Wn0L8lVeO2YX/bAs3zFu9Ps86P0na7G2VA+9ilGUh3sWFcMOtpJeKvdshx
-DazO8whpWh4P+By3E+xB/D08lV/DMEcaEg39hBzo/31ulEjJgRa1Dtf3VZhfdMX9
-r0+xil3b1r4DJGQcIhTu0qUjaBphFluVWXQgF1JzodALxPZOj2X538qrT94gXCJ4
-i482iJKWzkfXf5wc+hldFQ==',
+				'signature' => 'MR3FoYfFpRoaFq4ksgjCXKwtTURApGYotnS5gKWU8GNZqz2XqtVEHCnWX1ZAlbHF
+uyHTwzj8KjuVaSuXn8R/do58RvPXDMuiSXnyePFz2RsY1d7IPut33tYaVnvrwUlK
+DeERXcoAfoEmWCGyP6aIlhQ0oB9a6zDkGZLwa+ijk66LlIHGbFOeVt9Bh3T6FUIQ
+dhonJHyZMIB1dK2bXK5VFz+W8PdgtjCq+ch2UhzD+tDO/cHd1oBqRpbfIjsvWg2G
+AOkiWzRJlca535U81jCDhaYfa4xoSMO08zIVP9Rhf8Tx2aoCT4BkAC62CXQ57zcb
+hN8zNvqMCPxSixDG5NdxLg==',
 				'signatures' => [
-					'bz2' => 'bbluEOixuHZWbSGRXbM3XeVYi8bgb2XvFcUF+Pgf1qjuTJP9sCgkv4X9lwE/jar9
-v9sEZRfHSCzjBk5jZNf60X1lKX/Ohh0TMs5XTOGzlx3GRhLEE9Xiz7oLACo+4waq
-JQHto3pcUHHBrLwAqbL1MpCtk3g611UEmOaOEUO/M0ylgfCMpZ05HQc6XZg8u4AJ
-HQ9fLI2j3xhKX35mdQnVIa1GmQ6rR5sMxB7YcU7xUR0N75Vdy1mgenhHDhjry5or
-OvPa1LTb1wMsijHRHWC3TyzU45/tMbwxqVpjSErWkTHPzNR3+AxnYqgTEFWw9QIJ
-w9xSrkJCzLoLJgl2hbdsCQ==',
-					'zip' => 'BbTKa2k7i6kNOFR03yVidH4CrbnyxLkA0F76Yb4VMsP6u0D1/I//2ZAuuzgpjvOZ
-mOS73WZRzUDeTz2LWnMSFEoOL+C4Ygl5ro9v+cYI2HNT7gllIh4i0Z21ogXPuXq8
-cbD5O1Wn0L8lVeO2YX/bAs3zFu9Ps86P0na7G2VA+9ilGUh3sWFcMOtpJeKvdshx
-DazO8whpWh4P+By3E+xB/D08lV/DMEcaEg39hBzo/31ulEjJgRa1Dtf3VZhfdMX9
-r0+xil3b1r4DJGQcIhTu0qUjaBphFluVWXQgF1JzodALxPZOj2X538qrT94gXCJ4
-i482iJKWzkfXf5wc+hldFQ==',
+					'bz2' => 'DDn4sDt4UQj21FD+fw64KenrQB75gS+pQQCZFQHSqh8huiFCN9KuyJz3JV+bwyUL
+y7hQ5z+shYYJFG98qHL9At48kLkiXcNo5iiUwFgprsIvCunpT9u0EaApbqmGAOSk
+w6mRQEyRLRWubdIlWlz/2JL2sots9R19vb2u657mipn25VoB/1q5Zp0qUXzJg2Zp
+LR5cRmNgWJzSbHJ1CWN9JUDpK1Tviw9P07YIN8gjvqfMHtNQQ4euyGjd2gnMXJP4
+dKZkfRCu87VB5v0Gk/r+h2S0aKwECxwDSxbja8z7jmtu2guZi2PdL9D4xMFOqpXv
+2kGDuzLLUAp4yg4SoQXqig==',
+					'zip' => 'MR3FoYfFpRoaFq4ksgjCXKwtTURApGYotnS5gKWU8GNZqz2XqtVEHCnWX1ZAlbHF
+uyHTwzj8KjuVaSuXn8R/do58RvPXDMuiSXnyePFz2RsY1d7IPut33tYaVnvrwUlK
+DeERXcoAfoEmWCGyP6aIlhQ0oB9a6zDkGZLwa+ijk66LlIHGbFOeVt9Bh3T6FUIQ
+dhonJHyZMIB1dK2bXK5VFz+W8PdgtjCq+ch2UhzD+tDO/cHd1oBqRpbfIjsvWg2G
+AOkiWzRJlca535U81jCDhaYfa4xoSMO08zIVP9Rhf8Tx2aoCT4BkAC62CXQ57zcb
+hN8zNvqMCPxSixDG5NdxLg==',
 				],
 			],
 		],
-		'33.0.12.0' => [
+		'33.0.12.1' => [
 			'100' => [
-				'latest' => '34.0.7 RC1',
-				'internalVersion' => '34.0.7.0',
-				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.zip',
+				'latest' => '34.0.7 RC2',
+				'internalVersion' => '34.0.7.1',
+				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.zip',
 				'downloads' => [
 					'bz2' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc1/nextcloud-34.0.7rc1.tar.bz2',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.tar.bz2',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc2/nextcloud-34.0.7rc2.tar.bz2',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.tar.bz2',
 					],
 					'zip' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc1/nextcloud-34.0.7rc1.zip',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc1.zip',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v34.0.7rc2/nextcloud-34.0.7rc2.zip',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-34.0.7rc2.zip',
 					],
 				],
 				'web' => 'https://docs.nextcloud.com/server/34/admin_manual/maintenance/upgrade.html',
 				'eol' => '2027-06-09',
 				'minPHPVersion' => '8.2',
-				'signature' => 'BbTKa2k7i6kNOFR03yVidH4CrbnyxLkA0F76Yb4VMsP6u0D1/I//2ZAuuzgpjvOZ
-mOS73WZRzUDeTz2LWnMSFEoOL+C4Ygl5ro9v+cYI2HNT7gllIh4i0Z21ogXPuXq8
-cbD5O1Wn0L8lVeO2YX/bAs3zFu9Ps86P0na7G2VA+9ilGUh3sWFcMOtpJeKvdshx
-DazO8whpWh4P+By3E+xB/D08lV/DMEcaEg39hBzo/31ulEjJgRa1Dtf3VZhfdMX9
-r0+xil3b1r4DJGQcIhTu0qUjaBphFluVWXQgF1JzodALxPZOj2X538qrT94gXCJ4
-i482iJKWzkfXf5wc+hldFQ==',
+				'signature' => 'MR3FoYfFpRoaFq4ksgjCXKwtTURApGYotnS5gKWU8GNZqz2XqtVEHCnWX1ZAlbHF
+uyHTwzj8KjuVaSuXn8R/do58RvPXDMuiSXnyePFz2RsY1d7IPut33tYaVnvrwUlK
+DeERXcoAfoEmWCGyP6aIlhQ0oB9a6zDkGZLwa+ijk66LlIHGbFOeVt9Bh3T6FUIQ
+dhonJHyZMIB1dK2bXK5VFz+W8PdgtjCq+ch2UhzD+tDO/cHd1oBqRpbfIjsvWg2G
+AOkiWzRJlca535U81jCDhaYfa4xoSMO08zIVP9Rhf8Tx2aoCT4BkAC62CXQ57zcb
+hN8zNvqMCPxSixDG5NdxLg==',
 				'signatures' => [
-					'bz2' => 'bbluEOixuHZWbSGRXbM3XeVYi8bgb2XvFcUF+Pgf1qjuTJP9sCgkv4X9lwE/jar9
-v9sEZRfHSCzjBk5jZNf60X1lKX/Ohh0TMs5XTOGzlx3GRhLEE9Xiz7oLACo+4waq
-JQHto3pcUHHBrLwAqbL1MpCtk3g611UEmOaOEUO/M0ylgfCMpZ05HQc6XZg8u4AJ
-HQ9fLI2j3xhKX35mdQnVIa1GmQ6rR5sMxB7YcU7xUR0N75Vdy1mgenhHDhjry5or
-OvPa1LTb1wMsijHRHWC3TyzU45/tMbwxqVpjSErWkTHPzNR3+AxnYqgTEFWw9QIJ
-w9xSrkJCzLoLJgl2hbdsCQ==',
-					'zip' => 'BbTKa2k7i6kNOFR03yVidH4CrbnyxLkA0F76Yb4VMsP6u0D1/I//2ZAuuzgpjvOZ
-mOS73WZRzUDeTz2LWnMSFEoOL+C4Ygl5ro9v+cYI2HNT7gllIh4i0Z21ogXPuXq8
-cbD5O1Wn0L8lVeO2YX/bAs3zFu9Ps86P0na7G2VA+9ilGUh3sWFcMOtpJeKvdshx
-DazO8whpWh4P+By3E+xB/D08lV/DMEcaEg39hBzo/31ulEjJgRa1Dtf3VZhfdMX9
-r0+xil3b1r4DJGQcIhTu0qUjaBphFluVWXQgF1JzodALxPZOj2X538qrT94gXCJ4
-i482iJKWzkfXf5wc+hldFQ==',
+					'bz2' => 'DDn4sDt4UQj21FD+fw64KenrQB75gS+pQQCZFQHSqh8huiFCN9KuyJz3JV+bwyUL
+y7hQ5z+shYYJFG98qHL9At48kLkiXcNo5iiUwFgprsIvCunpT9u0EaApbqmGAOSk
+w6mRQEyRLRWubdIlWlz/2JL2sots9R19vb2u657mipn25VoB/1q5Zp0qUXzJg2Zp
+LR5cRmNgWJzSbHJ1CWN9JUDpK1Tviw9P07YIN8gjvqfMHtNQQ4euyGjd2gnMXJP4
+dKZkfRCu87VB5v0Gk/r+h2S0aKwECxwDSxbja8z7jmtu2guZi2PdL9D4xMFOqpXv
+2kGDuzLLUAp4yg4SoQXqig==',
+					'zip' => 'MR3FoYfFpRoaFq4ksgjCXKwtTURApGYotnS5gKWU8GNZqz2XqtVEHCnWX1ZAlbHF
+uyHTwzj8KjuVaSuXn8R/do58RvPXDMuiSXnyePFz2RsY1d7IPut33tYaVnvrwUlK
+DeERXcoAfoEmWCGyP6aIlhQ0oB9a6zDkGZLwa+ijk66LlIHGbFOeVt9Bh3T6FUIQ
+dhonJHyZMIB1dK2bXK5VFz+W8PdgtjCq+ch2UhzD+tDO/cHd1oBqRpbfIjsvWg2G
+AOkiWzRJlca535U81jCDhaYfa4xoSMO08zIVP9Rhf8Tx2aoCT4BkAC62CXQ57zcb
+hN8zNvqMCPxSixDG5NdxLg==',
 				],
 			],
 		],
 		'33' => [
 			'100' => [
-				'latest' => '33.0.12 RC1',
-				'internalVersion' => '33.0.12.0',
-				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.zip',
+				'latest' => '33.0.12 RC2',
+				'internalVersion' => '33.0.12.1',
+				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.zip',
 				'downloads' => [
 					'bz2' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc1/nextcloud-33.0.12rc1.tar.bz2',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.tar.bz2',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc2/nextcloud-33.0.12rc2.tar.bz2',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.tar.bz2',
 					],
 					'zip' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc1/nextcloud-33.0.12rc1.zip',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.zip',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc2/nextcloud-33.0.12rc2.zip',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.zip',
 					],
 				],
 				'web' => 'https://docs.nextcloud.com/server/33/admin_manual/maintenance/upgrade.html',
 				'eol' => '2027-02-18',
 				'minPHPVersion' => '8.2',
-				'signature' => 'Ln+ZtcXM9kI05HmneD/SEb2D/uhMXRsCil6P7pPskjVJ0mB3gQ1tudlYzvLGnUfL
-9ChxMGNpzH6TJ7QtdaeoQr331cSol7i7PxKlhysKjyOrV2bBHYs2KxQZ3AIjIPWn
-i/6ghnfMcO+/VJ+rFOI3osADV+bJu82IYMLjN7xyp2WBsKReeyKb1hJ4mntK9Plh
-5MqAjz48F0OTfMRT+eGxBCcbDPLuag+tHf3PYKVsyZdf6pwW7/FlNqMUIB2q0R71
-Xl4xPlNq6hRfywlKuvpSSGIubQcI3OhoYMLzUzW9+VyEE625u+7Eyh+NBlyoKZ1b
-tjDL4M864oQVKIovLqcFsQ==',
+				'signature' => '0JZ4dDEfAeMrcYbjk5JTXNq7h9SGFvXmLrMubhfE7YM16LuVutvZzDZSDSVSk2D1
+YBB3yHqDLW9h2q946yp4QqDKGh9M9jIt+0TvI63DtT39dDkcNSII2mFICU111o52
+O0vJeiQDxhuiLnLnadO2sD+ZoFjrHThxcD8RdxCsbHG8WvJV+zfynAdjoQcNXKfp
+uv11DNoMJiq3XTV5LUgYm/WaZShQ6fYhy2iecsJjx8RjP8HALHQnjVEBVIs/zzro
+uf2BfCsFuYvQPl1t9Y10psCpyGZAf9U5ltD7lE5DbjsSrJM7UijB1JGrHtt+0959
+nTaF8qrxVadNieNWHP0kNg==',
 				'signatures' => [
-					'bz2' => 'C/npU1p9PmYiPlGX5fAewCZmnYVyuZOVBvxIMF55Bz6GNGhpBi/nn0wjjvnS49+l
-BgHpwjYQbxaZ3/65Kb7z6GlKPx174GhJRb2kSt7nlA9F/ElvUy2vglM3yETuxSXv
-pOdKFbXO5iVDKvVuuDvnLFX6zZSqsWsP6sVwBJb9DZXLzYUYZgUcASbk30gpcgXh
-QLYx4pxUp6P7pq86U81EBcV+tepRcacDLInkyWZH4jkIkM31Q1rZS9wjM0xK8IwB
-4KrEmOuBTdKsDXNkuZuo5NgfF0l3/5JV7mmTdgeYSRbNHGIKtM8ByUqtfINojq4t
-5scmFP/GwR5xN1yoL1FcxA==',
-					'zip' => 'Ln+ZtcXM9kI05HmneD/SEb2D/uhMXRsCil6P7pPskjVJ0mB3gQ1tudlYzvLGnUfL
-9ChxMGNpzH6TJ7QtdaeoQr331cSol7i7PxKlhysKjyOrV2bBHYs2KxQZ3AIjIPWn
-i/6ghnfMcO+/VJ+rFOI3osADV+bJu82IYMLjN7xyp2WBsKReeyKb1hJ4mntK9Plh
-5MqAjz48F0OTfMRT+eGxBCcbDPLuag+tHf3PYKVsyZdf6pwW7/FlNqMUIB2q0R71
-Xl4xPlNq6hRfywlKuvpSSGIubQcI3OhoYMLzUzW9+VyEE625u+7Eyh+NBlyoKZ1b
-tjDL4M864oQVKIovLqcFsQ==',
+					'bz2' => 'YmQis7Sena3tr8YcOkd0SRO7qD8q9lX5GjZ4xezN4KtGe+tTzD/UUFdCrcz9Khv3
+wDfjk6WmwBSWPUMsS+nDLSAsrgEQC6L2ZIXS8pdxaZ0D4U3B/5ZE5zOn3nkcyxo2
+9J84EmqOC+4sPkJpB/WwjoPztuBSIc3XVeO1BbCojtQQqIOGaVpoeDahk0EZ1Ys5
+b/0rhBVT6z6RYavr1+1Kobb0GMtRrJgUUdsbAitgqgrRz958Yra/R7ky66bxBAbw
+s66w1MebP3QPlZd9mUw9KIZtGQuCniPMjvCYqVl7AzyVYBmVL3r0S1USkPrrmHDh
+amG0KsuyonacCEfK9Oac9A==',
+					'zip' => '0JZ4dDEfAeMrcYbjk5JTXNq7h9SGFvXmLrMubhfE7YM16LuVutvZzDZSDSVSk2D1
+YBB3yHqDLW9h2q946yp4QqDKGh9M9jIt+0TvI63DtT39dDkcNSII2mFICU111o52
+O0vJeiQDxhuiLnLnadO2sD+ZoFjrHThxcD8RdxCsbHG8WvJV+zfynAdjoQcNXKfp
+uv11DNoMJiq3XTV5LUgYm/WaZShQ6fYhy2iecsJjx8RjP8HALHQnjVEBVIs/zzro
+uf2BfCsFuYvQPl1t9Y10psCpyGZAf9U5ltD7lE5DbjsSrJM7UijB1JGrHtt+0959
+nTaF8qrxVadNieNWHP0kNg==',
 				],
 			],
 		],
 		'32.0.15.1' => [
 			'100' => [
-				'latest' => '33.0.12 RC1',
-				'internalVersion' => '33.0.12.0',
-				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.zip',
+				'latest' => '33.0.12 RC2',
+				'internalVersion' => '33.0.12.1',
+				'downloadUrl' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.zip',
 				'downloads' => [
 					'bz2' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc1/nextcloud-33.0.12rc1.tar.bz2',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.tar.bz2',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc2/nextcloud-33.0.12rc2.tar.bz2',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.tar.bz2',
 					],
 					'zip' => [
-						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc1/nextcloud-33.0.12rc1.zip',
-						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc1.zip',
+						'0' => 'https://github.com/nextcloud-releases/server/releases/download/v33.0.12rc2/nextcloud-33.0.12rc2.zip',
+						'1' => 'https://download.nextcloud.com/server/prereleases/nextcloud-33.0.12rc2.zip',
 					],
 				],
 				'web' => 'https://docs.nextcloud.com/server/33/admin_manual/maintenance/upgrade.html',
 				'eol' => '2027-02-18',
 				'minPHPVersion' => '8.2',
-				'signature' => 'Ln+ZtcXM9kI05HmneD/SEb2D/uhMXRsCil6P7pPskjVJ0mB3gQ1tudlYzvLGnUfL
-9ChxMGNpzH6TJ7QtdaeoQr331cSol7i7PxKlhysKjyOrV2bBHYs2KxQZ3AIjIPWn
-i/6ghnfMcO+/VJ+rFOI3osADV+bJu82IYMLjN7xyp2WBsKReeyKb1hJ4mntK9Plh
-5MqAjz48F0OTfMRT+eGxBCcbDPLuag+tHf3PYKVsyZdf6pwW7/FlNqMUIB2q0R71
-Xl4xPlNq6hRfywlKuvpSSGIubQcI3OhoYMLzUzW9+VyEE625u+7Eyh+NBlyoKZ1b
-tjDL4M864oQVKIovLqcFsQ==',
+				'signature' => '0JZ4dDEfAeMrcYbjk5JTXNq7h9SGFvXmLrMubhfE7YM16LuVutvZzDZSDSVSk2D1
+YBB3yHqDLW9h2q946yp4QqDKGh9M9jIt+0TvI63DtT39dDkcNSII2mFICU111o52
+O0vJeiQDxhuiLnLnadO2sD+ZoFjrHThxcD8RdxCsbHG8WvJV+zfynAdjoQcNXKfp
+uv11DNoMJiq3XTV5LUgYm/WaZShQ6fYhy2iecsJjx8RjP8HALHQnjVEBVIs/zzro
+uf2BfCsFuYvQPl1t9Y10psCpyGZAf9U5ltD7lE5DbjsSrJM7UijB1JGrHtt+0959
+nTaF8qrxVadNieNWHP0kNg==',
 				'signatures' => [
-					'bz2' => 'C/npU1p9PmYiPlGX5fAewCZmnYVyuZOVBvxIMF55Bz6GNGhpBi/nn0wjjvnS49+l
-BgHpwjYQbxaZ3/65Kb7z6GlKPx174GhJRb2kSt7nlA9F/ElvUy2vglM3yETuxSXv
-pOdKFbXO5iVDKvVuuDvnLFX6zZSqsWsP6sVwBJb9DZXLzYUYZgUcASbk30gpcgXh
-QLYx4pxUp6P7pq86U81EBcV+tepRcacDLInkyWZH4jkIkM31Q1rZS9wjM0xK8IwB
-4KrEmOuBTdKsDXNkuZuo5NgfF0l3/5JV7mmTdgeYSRbNHGIKtM8ByUqtfINojq4t
-5scmFP/GwR5xN1yoL1FcxA==',
-					'zip' => 'Ln+ZtcXM9kI05HmneD/SEb2D/uhMXRsCil6P7pPskjVJ0mB3gQ1tudlYzvLGnUfL
-9ChxMGNpzH6TJ7QtdaeoQr331cSol7i7PxKlhysKjyOrV2bBHYs2KxQZ3AIjIPWn
-i/6ghnfMcO+/VJ+rFOI3osADV+bJu82IYMLjN7xyp2WBsKReeyKb1hJ4mntK9Plh
-5MqAjz48F0OTfMRT+eGxBCcbDPLuag+tHf3PYKVsyZdf6pwW7/FlNqMUIB2q0R71
-Xl4xPlNq6hRfywlKuvpSSGIubQcI3OhoYMLzUzW9+VyEE625u+7Eyh+NBlyoKZ1b
-tjDL4M864oQVKIovLqcFsQ==',
+					'bz2' => 'YmQis7Sena3tr8YcOkd0SRO7qD8q9lX5GjZ4xezN4KtGe+tTzD/UUFdCrcz9Khv3
+wDfjk6WmwBSWPUMsS+nDLSAsrgEQC6L2ZIXS8pdxaZ0D4U3B/5ZE5zOn3nkcyxo2
+9J84EmqOC+4sPkJpB/WwjoPztuBSIc3XVeO1BbCojtQQqIOGaVpoeDahk0EZ1Ys5
+b/0rhBVT6z6RYavr1+1Kobb0GMtRrJgUUdsbAitgqgrRz958Yra/R7ky66bxBAbw
+s66w1MebP3QPlZd9mUw9KIZtGQuCniPMjvCYqVl7AzyVYBmVL3r0S1USkPrrmHDh
+amG0KsuyonacCEfK9Oac9A==',
+					'zip' => '0JZ4dDEfAeMrcYbjk5JTXNq7h9SGFvXmLrMubhfE7YM16LuVutvZzDZSDSVSk2D1
+YBB3yHqDLW9h2q946yp4QqDKGh9M9jIt+0TvI63DtT39dDkcNSII2mFICU111o52
+O0vJeiQDxhuiLnLnadO2sD+ZoFjrHThxcD8RdxCsbHG8WvJV+zfynAdjoQcNXKfp
+uv11DNoMJiq3XTV5LUgYm/WaZShQ6fYhy2iecsJjx8RjP8HALHQnjVEBVIs/zzro
+uf2BfCsFuYvQPl1t9Y10psCpyGZAf9U5ltD7lE5DbjsSrJM7UijB1JGrHtt+0959
+nTaF8qrxVadNieNWHP0kNg==',
 				],
 			],
 		],
