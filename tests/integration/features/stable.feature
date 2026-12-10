@@ -871,22 +871,22 @@ Scenario: Updating Nextcloud 32 on the stable channel
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "35.0.3.2" is available
-    And URL to download is "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.3/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.3/nextcloud-35.0.3.tar.bz2"
+    And Update to version "35.0.4.3" is available
+    And URL to download is "https://download.nextcloud.com/server/releases/nextcloud-35.0.4.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.4.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.4.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4/nextcloud-35.0.4.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4/nextcloud-35.0.4.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/35/admin_manual/maintenance/upgrade.html"
     And EOL is set to "0"
     And The signature is
     """
-    Q4jOGVUFIVT39bHWlKb36zaU+r5ZRB/HoyHG41nAkgtAoYDhNeTyz4a9rpFimJEu
-    s1ORyZoKU90wP0k18WKr3CsNfqYJovtWJCPyX1Ba4S34BG9XKyEukN7IxiCrFHuv
-    X6oZecBIz8d6ZFAtNf1iS4rRZV6kF0TaySHL06nWnUHUVgvtFCfHAu+F1yzZnQA+
-    xD8SogiIVu1qzimBsqpbKuTyzUPn+crgHRFVFdc8/BL2qqGtjiUo+BSeS0Gavt8o
-    JGz174HwIkTOLDZUIKRtOTtKSmIvN5V5B68MFbbFjawAhuqKaXCp9goUAcRpsx5Y
-    TdsG0ayiaOMkqKe55rjv7A==
+    q/XNykQOWYbhrOB6K7BFMDfWlAlWOq+ebFXTHy6zUX6ASSZNYL44wyVAGkOz2thj
+    Ni6vtSYfZj/w5qn7KLeKuBfIjP09DOqqgdUuFk1kqHPEW/7oSULJpBZBTrQslDMq
+    K7kdtVKgDCpt34Y7kDDF5lwN9FdjxhCfrsHukfEKHSEB7Pr/4VA91OZpifAShpnH
+    +TTE2WTLTkZ7lmV01h9+cTUtS5lVZwoneXDwr1vkDwxKu4FXYHekOhAdcy+hrd7G
+    OHTEdtNWSPqD4j9eUTo5WHPdg1wbd1oJWP16OUsTiTo+0VQ3ssjqyrHjTmodQj6g
+    egjwSz3z+5c/gKvL/j3Yrg==
     """
 
   Scenario: Updating Nextcloud 35 on the stable channel
@@ -896,20 +896,20 @@ Scenario: Updating Nextcloud 32 on the stable channel
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "35.0.3.2" is available
-    And URL to download is "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.3.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.3/nextcloud-35.0.3.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.3/nextcloud-35.0.3.tar.bz2"
+    And Update to version "35.0.4.3" is available
+    And URL to download is "https://download.nextcloud.com/server/releases/nextcloud-35.0.4.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.4.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-35.0.4.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4/nextcloud-35.0.4.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v35.0.4/nextcloud-35.0.4.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/35/admin_manual/maintenance/upgrade.html"
     And EOL is set to "0"
     And The signature is
     """
-    Q4jOGVUFIVT39bHWlKb36zaU+r5ZRB/HoyHG41nAkgtAoYDhNeTyz4a9rpFimJEu
-    s1ORyZoKU90wP0k18WKr3CsNfqYJovtWJCPyX1Ba4S34BG9XKyEukN7IxiCrFHuv
-    X6oZecBIz8d6ZFAtNf1iS4rRZV6kF0TaySHL06nWnUHUVgvtFCfHAu+F1yzZnQA+
-    xD8SogiIVu1qzimBsqpbKuTyzUPn+crgHRFVFdc8/BL2qqGtjiUo+BSeS0Gavt8o
-    JGz174HwIkTOLDZUIKRtOTtKSmIvN5V5B68MFbbFjawAhuqKaXCp9goUAcRpsx5Y
-    TdsG0ayiaOMkqKe55rjv7A==
+    q/XNykQOWYbhrOB6K7BFMDfWlAlWOq+ebFXTHy6zUX6ASSZNYL44wyVAGkOz2thj
+    Ni6vtSYfZj/w5qn7KLeKuBfIjP09DOqqgdUuFk1kqHPEW/7oSULJpBZBTrQslDMq
+    K7kdtVKgDCpt34Y7kDDF5lwN9FdjxhCfrsHukfEKHSEB7Pr/4VA91OZpifAShpnH
+    +TTE2WTLTkZ7lmV01h9+cTUtS5lVZwoneXDwr1vkDwxKu4FXYHekOhAdcy+hrd7G
+    OHTEdtNWSPqD4j9eUTo5WHPdg1wbd1oJWP16OUsTiTo+0VQ3ssjqyrHjTmodQj6g
+    egjwSz3z+5c/gKvL/j3Yrg==
     """
