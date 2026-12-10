@@ -771,22 +771,22 @@ Scenario: Updating Nextcloud 32 on the stable channel
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "33.0.11.2" is available
-    And URL to download is "https://download.nextcloud.com/server/releases/nextcloud-33.0.11.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-33.0.11.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-33.0.11.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.11/nextcloud-33.0.11.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.11/nextcloud-33.0.11.tar.bz2"
+    And Update to version "33.0.12.2" is available
+    And URL to download is "https://download.nextcloud.com/server/releases/nextcloud-33.0.12.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-33.0.12.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-33.0.12.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12/nextcloud-33.0.12.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12/nextcloud-33.0.12.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/33/admin_manual/maintenance/upgrade.html"
     And EOL date is set to "2027-02-18"
     And The signature is
     """
-    g6C2XGlqh9zkdhCmOg1X5cnX91lAV2+lWTYtMIZBOdaXabqhsu+O1OP2BSi7JRCC
-    Aq02Mwpco/yz1i/WqChqzePyY+49FIGvoBPQUbQOLcd121DWM5zPMqtl5TFZJoeW
-    yNtk9JNbXKTh2CdRs5ZJ1m/ZZCfx0nCY0B5CxL43HMwTMYDuekpH+9SN4v6SA0hm
-    czblYsudxFeUfnYmhwsYB/GyVL+mBTpFtpTWNZYp7TTjmmC/t4HgoufdkQKVhf8K
-    WVBv+3d//PLHS5Vjcj/UyYrDF6pyiKDM6rErubidFPLsHu+pwzUh+6rHwUkg1pGK
-    RlVymNPDG7hXk+8wC1nTeA==
+    Ymt79MAjgwMrsNyKZvg7QEFmi/xcHC5I4MgKwY6s706wEsfu1u3VArdTpwH7RSv5
+    +n/8a7JCLZVdr9Pdiz479SPLhevFz8LH2vwIB2IECSYKzOrUbspG3zl2OmLBnsRh
+    Cua1jLQa1Zj0VUP31a+DWRrto7HCn5Sp8WbcZHwPxhcf81aChXlQBNE4IJHFjjiH
+    xnmpTFXdmGXB+kiq8ezkSVb3GQxLF1aVNbaV2UE5TrHtqsKW/mXLAeT21yeJ8306
+    CgLK802lukfGfvZr2rRpeb9R8GAHNWRAtvAiqWnmdursetFwKf9fH9Dd6yutidNx
+    ogDNFvnjTjjQAs+et00i2w==
     """
 
   Scenario: Updating Nextcloud 33 on the stable channel
@@ -796,27 +796,27 @@ Scenario: Updating Nextcloud 32 on the stable channel
     And the installation mtime is "11"
     When The request is sent
     Then The response is non-empty
-    And Update to version "33.0.11.2" is available
-    And URL to download is "https://download.nextcloud.com/server/releases/nextcloud-33.0.11.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-33.0.11.zip"
-    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-33.0.11.tar.bz2"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.11/nextcloud-33.0.11.zip"
-    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.11/nextcloud-33.0.11.tar.bz2"
+    And Update to version "33.0.12.2" is available
+    And URL to download is "https://download.nextcloud.com/server/releases/nextcloud-33.0.12.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-33.0.12.zip"
+    And Download URLS contain "https://download.nextcloud.com/server/releases/nextcloud-33.0.12.tar.bz2"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12/nextcloud-33.0.12.zip"
+    And Download URLS contain "https://github.com/nextcloud-releases/server/releases/download/v33.0.12/nextcloud-33.0.12.tar.bz2"
     And URL to documentation is "https://docs.nextcloud.com/server/33/admin_manual/maintenance/upgrade.html"
     And EOL date is set to "2027-02-18"
     And The signature is
     """
-    g6C2XGlqh9zkdhCmOg1X5cnX91lAV2+lWTYtMIZBOdaXabqhsu+O1OP2BSi7JRCC
-    Aq02Mwpco/yz1i/WqChqzePyY+49FIGvoBPQUbQOLcd121DWM5zPMqtl5TFZJoeW
-    yNtk9JNbXKTh2CdRs5ZJ1m/ZZCfx0nCY0B5CxL43HMwTMYDuekpH+9SN4v6SA0hm
-    czblYsudxFeUfnYmhwsYB/GyVL+mBTpFtpTWNZYp7TTjmmC/t4HgoufdkQKVhf8K
-    WVBv+3d//PLHS5Vjcj/UyYrDF6pyiKDM6rErubidFPLsHu+pwzUh+6rHwUkg1pGK
-    RlVymNPDG7hXk+8wC1nTeA==
+    Ymt79MAjgwMrsNyKZvg7QEFmi/xcHC5I4MgKwY6s706wEsfu1u3VArdTpwH7RSv5
+    +n/8a7JCLZVdr9Pdiz479SPLhevFz8LH2vwIB2IECSYKzOrUbspG3zl2OmLBnsRh
+    Cua1jLQa1Zj0VUP31a+DWRrto7HCn5Sp8WbcZHwPxhcf81aChXlQBNE4IJHFjjiH
+    xnmpTFXdmGXB+kiq8ezkSVb3GQxLF1aVNbaV2UE5TrHtqsKW/mXLAeT21yeJ8306
+    CgLK802lukfGfvZr2rRpeb9R8GAHNWRAtvAiqWnmdursetFwKf9fH9Dd6yutidNx
+    ogDNFvnjTjjQAs+et00i2w==
     """
 
   Scenario: Updating Nextcloud latest 33 to 34 on the stable channel
     Given There is a release with channel "stable"
-    And The received version is "33.0.11.2"
+    And The received version is "33.0.12.2"
     And The received PHP version is "8.2.0"
     And the installation mtime is "91"
     When The request is sent
